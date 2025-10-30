@@ -1,0 +1,30 @@
+﻿# testshred Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2025-10-30
+
+## Active Technologies
+
+- TypeScript (web), platform mobile via Capacitor + React, routing, state mgmt; paiement via prestataire tiers; cartographie; notifications (001-community-platform)
+
+## Project Structure
+
+```text
+backend/
+frontend/
+tests/
+```
+
+## Commands
+
+npm test; npm run lint
+
+## Code Style
+
+TypeScript (web), platform mobile via Capacitor: Follow standard conventions
+
+## Recent Changes
+
+- 001-community-platform: Added TypeScript (web), platform mobile via Capacitor + React, routing, state mgmt; paiement via prestataire tiers; cartographie; notifications
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->

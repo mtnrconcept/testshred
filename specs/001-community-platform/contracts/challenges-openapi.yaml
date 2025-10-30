@@ -1,0 +1,25 @@
+﻿openapi: 3.0.3
+info:
+  title: Challenges API
+  version: 0.1.0
+paths:
+  /challenges:
+    get:
+      summary: List challenges
+      responses:
+        '200': { description: OK }
+  /challenges/{id}/register:
+    post:
+      summary: Register to challenge
+      responses:
+        '200': { description: OK }
+  /challenges/{id}/submit:
+    post:
+      summary: Submit entry
+      responses:
+        '200': { description: OK }
+  /users/{id}/challenges:
+    get:
+      summary: User challenge history
+      responses:
+        '200': { description: OK }

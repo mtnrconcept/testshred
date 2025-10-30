@@ -1,0 +1,34 @@
+﻿openapi: 3.0.3
+info:
+  title: Messages & Notifications API
+  version: 0.1.0
+paths:
+  /conversations:
+    get:
+      summary: List conversations
+      responses:
+        '200': { description: OK }
+  /conversations/{id}/messages:
+    get:
+      summary: List messages
+      responses:
+        '200': { description: OK }
+    post:
+      summary: Send message
+      responses:
+        '201': { description: Created }
+  /conversations/{id}/read/{messageId}:
+    post:
+      summary: Mark message read
+      responses:
+        '200': { description: OK }
+  /users/{id}/notifications:
+    get:
+      summary: Get notifications
+      responses:
+        '200': { description: OK }
+  /users/{id}/notification-prefs:
+    put:
+      summary: Update notification preferences
+      responses:
+        '200': { description: OK }

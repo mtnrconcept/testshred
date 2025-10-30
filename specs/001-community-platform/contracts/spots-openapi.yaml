@@ -1,0 +1,29 @@
+﻿openapi: 3.0.3
+info:
+  title: Spots & Posts API
+  version: 0.1.0
+paths:
+  /spots:
+    get:
+      summary: List spots
+      responses:
+        '200': { description: OK }
+    post:
+      summary: Create spot
+      responses:
+        '201': { description: Created }
+  /spots/{id}:
+    get:
+      summary: Get spot
+      responses:
+        '200': { description: OK }
+  /spots/{id}/posts:
+    get:
+      summary: Posts by spot
+      responses:
+        '200': { description: OK }
+  /posts:
+    post:
+      summary: Create post
+      responses:
+        '201': { description: Created }

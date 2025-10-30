@@ -1,0 +1,19 @@
+﻿openapi: 3.0.3
+info:
+  title: Sponsor Cockpit API
+  version: 0.1.0
+paths:
+  /sponsor/campaigns:
+    get:
+      summary: List campaigns
+      responses:
+        '200': { description: OK }
+    post:
+      summary: Create campaign
+      responses:
+        '201': { description: Created }
+  /sponsor/analytics:
+    get:
+      summary: Analytics overview
+      responses:
+        '200': { description: OK }
